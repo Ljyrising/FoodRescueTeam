@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "临期救援队主模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "临期食材管理与菜谱救援应用"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "临期救援队"
+    },
+    {
+      "name": "vibrate_permission_reason",
+      "value": "用于触控反馈功能"
+    }
+  ]
+}
